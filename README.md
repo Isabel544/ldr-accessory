@@ -1,4 +1,5 @@
 # ldr-accessory
+everything involving the project, not just the code
 Connect to Bluetooth to receive and send signals (blink, vibrate, speaker)
 
 Reference for connecting to Pico 2 W Bluetooth
@@ -82,3 +83,4 @@ When you first create the app or each time you edit app.json, you have to follow
 
 If you cleared terminal and want to get the link again without rebuilding the whole thing again:
 - npx eas-cli@latest build:list
+
