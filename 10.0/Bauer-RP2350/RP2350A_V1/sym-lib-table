@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "rp2350a-qfn60")(type "KiCad")(uri "${KIPRJMOD}/rp2350a-qfn60.kicad_sym")(options "")(descr ""))
+  (lib (name "RT6150B-33GQW")(type "KiCad")(uri "${KIPRJMOD}/RT6150B-33GQW/RT6150B-33GQW.kicad_sym")(options "")(descr ""))
+)

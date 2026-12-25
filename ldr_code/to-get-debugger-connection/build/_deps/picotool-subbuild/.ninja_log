@@ -1,0 +1,21 @@
+# ninja log v6
+5	204	8160643008472436	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-mkdir	e470e814d4392be0
+5	204	8160643008472436	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-mkdir	e470e814d4392be0
+205	9809	8160643104525034	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-download	5f812ae87a98537f
+205	9809	8160643104525034	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-download	5f812ae87a98537f
+9809	10296	8160643104719186	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-update	b17e39301c4c3969
+9809	10296	8160643104719186	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-update	b17e39301c4c3969
+10296	10486	8160643111303120	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-patch	9fa584695cac71fa
+10296	10486	8160643111303120	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-patch	9fa584695cac71fa
+10487	10667	8160643113122795	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-configure	79e35cc36d5614fb
+10487	10667	8160643113122795	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-configure	79e35cc36d5614fb
+10667	10843	8160643114867895	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-build	7c98fcf7cf1aec36
+10667	10843	8160643114867895	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-build	7c98fcf7cf1aec36
+10844	11022	8160643116654603	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-install	67b7587fc4bbf1b0
+10844	11022	8160643116654603	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-install	67b7587fc4bbf1b0
+11022	11190	8160643118366033	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-test	1253c22580b15c2c
+11022	11190	8160643118366033	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-test	1253c22580b15c2c
+11191	11432	8160643120757120	CMakeFiles/picotool-populate-complete	166a7fff9560e676
+11191	11432	8160643120757120	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-done	166a7fff9560e676
+11191	11432	8160643120757120	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/CMakeFiles/picotool-populate-complete	166a7fff9560e676
+11191	11432	8160643120757120	C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-done	166a7fff9560e676
