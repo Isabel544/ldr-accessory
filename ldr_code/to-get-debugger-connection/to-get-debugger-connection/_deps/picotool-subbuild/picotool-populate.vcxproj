@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{C13643FE-4D44-321F-8093-1ED2D98E1BC8}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>picotool-populate</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\0e1a3bf78bb06e4ed47ea9fbd6edd70e\picotool-populate-mkdir.rule">
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Creating directories for 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -Dcfgdir=/Debug -P C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/tmp/picotool-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-mkdir</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\0e1a3bf78bb06e4ed47ea9fbd6edd70e\picotool-populate-download.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Performing download step (git clone) for 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/tmp/picotool-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\picotool-populate-gitinfo.txt;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-mkdir;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-download</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\0e1a3bf78bb06e4ed47ea9fbd6edd70e\picotool-populate-update.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Performing update step for 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/tmp/picotool-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\tmp\picotool-populate-gitupdate.cmake;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\picotool-populate-update-info.txt;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-download;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-update</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\0e1a3bf78bb06e4ed47ea9fbd6edd70e\picotool-populate-patch.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No patch step for 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\picotool-populate-patch-info.txt;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-update;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-patch</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\0e1a3bf78bb06e4ed47ea9fbd6edd70e\picotool-populate-configure.rule">
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No configure step for 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\tmp\picotool-populate-cfgcmd.txt;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-patch;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-configure</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\0e1a3bf78bb06e4ed47ea9fbd6edd70e\picotool-populate-build.rule">
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No build step for 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-configure;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-build</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\0e1a3bf78bb06e4ed47ea9fbd6edd70e\picotool-populate-install.rule">
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No install step for 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-build;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-install</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\0e1a3bf78bb06e4ed47ea9fbd6edd70e\picotool-populate-test.rule">
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No test step for 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-install;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-test</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\16cecdf930643d9906ab26c33e86f0e8\picotool-populate-complete.rule">
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Completed 'picotool-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E make_directory C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/CMakeFiles/Debug/picotool-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-install;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-mkdir;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-download;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-update;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-patch;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-configure;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-build;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\src\picotool-populate-stamp\Debug\picotool-populate-test;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\Debug\picotool-populate-complete</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\143724c2de70dffe72932d627a46c969\picotool-populate.rule">
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\Debug\picotool-populate-complete;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\picotool-populate</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -SC:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild -BC:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild --check-stamp-file C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\3.31.5\CMakeSystem.cmake;C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\picotool-populate-prefix\tmp\picotool-populate-mkdirs.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\CMakeGenericSystem.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject\PatchInfo.txt.in;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject\RepositoryInfo.txt.in;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject\UpdateInfo.txt.in;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject\cfgcmd.txt.in;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject\gitclone.cmake.in;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject\gitupdate.cmake.in;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject\mkdirs.cmake.in;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\Platform\Windows.cmake;C:\Users\User\.pico-sdk\cmake\v3.31.5\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\picotool-populate">
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\ZERO_CHECK.vcxproj">
+      <Project>{2BD7A291-474D-3FEA-84D3-083B4A2A7D71}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

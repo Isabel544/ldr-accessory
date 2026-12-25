@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\532925fa779068c32b248609eeade285\pioasmBuild-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\532925fa779068c32b248609eeade285\pioasmBuild-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\532925fa779068c32b248609eeade285\pioasmBuild-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\532925fa779068c32b248609eeade285\pioasmBuild-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\532925fa779068c32b248609eeade285\pioasmBuild-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\532925fa779068c32b248609eeade285\pioasmBuild-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\532925fa779068c32b248609eeade285\pioasmBuild-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\f3e01fed53fb657dd64ba03c07a34089\pioasmBuild-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\d9ffad8529d5d24edab42cb4562858b6\pioasmBuild.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_cyw43_driver\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\pico-sdk\src\rp2_common\pico_cyw43_driver\CMakeFiles\pioasmBuild" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E9D86C2E-7FC7-377B-BCC5-6FB4FD13C602}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

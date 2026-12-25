@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-subbuild\CMakeFiles\143724c2de70dffe72932d627a46c969\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1AB64535-5A12-3E17-916A-730384D7A477}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

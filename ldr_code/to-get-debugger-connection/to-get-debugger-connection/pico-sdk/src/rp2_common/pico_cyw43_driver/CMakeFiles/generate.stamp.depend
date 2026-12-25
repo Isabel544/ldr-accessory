@@ -1,0 +1,11 @@
+# CMake generation dependency list for this directory.
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/tmp/pioasmBuild-mkdirs.cmake
+C:/Users/User/.pico-sdk/cmake/v3.31.5/share/cmake-3.31/Modules/ExternalProject.cmake
+C:/Users/User/.pico-sdk/cmake/v3.31.5/share/cmake-3.31/Modules/ExternalProject/PatchInfo.txt.in
+C:/Users/User/.pico-sdk/cmake/v3.31.5/share/cmake-3.31/Modules/ExternalProject/RepositoryInfo.txt.in
+C:/Users/User/.pico-sdk/cmake/v3.31.5/share/cmake-3.31/Modules/ExternalProject/UpdateInfo.txt.in
+C:/Users/User/.pico-sdk/cmake/v3.31.5/share/cmake-3.31/Modules/ExternalProject/cfgcmd.txt.in
+C:/Users/User/.pico-sdk/cmake/v3.31.5/share/cmake-3.31/Modules/ExternalProject/mkdirs.cmake.in
+C:/Users/User/.pico-sdk/cmake/v3.31.5/share/cmake-3.31/Modules/ExternalProject/shared_internal_commands.cmake
+C:/Users/User/.pico-sdk/sdk/2.2.0/src/rp2_common/pico_cyw43_driver/CMakeLists.txt
+C:/Users/User/.pico-sdk/sdk/2.2.0/tools/Findpioasm.cmake

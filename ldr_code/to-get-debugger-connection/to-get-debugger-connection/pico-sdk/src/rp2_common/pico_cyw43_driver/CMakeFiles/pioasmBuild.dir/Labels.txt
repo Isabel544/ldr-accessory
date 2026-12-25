@@ -1,0 +1,13 @@
+# Target labels
+ pioasmBuild
+# Source files and their labels
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/pioasmBuild
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/d9ffad8529d5d24edab42cb4562858b6/pioasmBuild.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/f3e01fed53fb657dd64ba03c07a34089/pioasmBuild-complete.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/532925fa779068c32b248609eeade285/pioasmBuild-build.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/532925fa779068c32b248609eeade285/pioasmBuild-configure.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/532925fa779068c32b248609eeade285/pioasmBuild-download.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/532925fa779068c32b248609eeade285/pioasmBuild-install.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/532925fa779068c32b248609eeade285/pioasmBuild-mkdir.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/532925fa779068c32b248609eeade285/pioasmBuild-patch.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/532925fa779068c32b248609eeade285/pioasmBuild-update.rule

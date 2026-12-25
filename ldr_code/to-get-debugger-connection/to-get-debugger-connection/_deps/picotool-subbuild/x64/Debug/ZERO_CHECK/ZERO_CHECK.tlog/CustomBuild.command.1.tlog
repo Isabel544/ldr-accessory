@@ -1,0 +1,10 @@
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\143724C2DE70DFFE72932D627A46C969\GENERATE.STAMP.RULE
+setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -SC:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild -BC:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

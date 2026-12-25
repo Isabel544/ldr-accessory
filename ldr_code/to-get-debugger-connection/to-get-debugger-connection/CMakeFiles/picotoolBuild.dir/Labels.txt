@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/picotoolBuild
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/a082429817f24d391b4b1663dd3e4ec2/picotoolBuild.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/d244725b8ab50756ed2be738c3083c09/picotoolBuild-complete.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/3fd3d9c743d719a3ae658cdf79cd98e5/picotoolBuild-build.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/3fd3d9c743d719a3ae658cdf79cd98e5/picotoolBuild-configure.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/3fd3d9c743d719a3ae658cdf79cd98e5/picotoolBuild-download.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/3fd3d9c743d719a3ae658cdf79cd98e5/picotoolBuild-install.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/3fd3d9c743d719a3ae658cdf79cd98e5/picotoolBuild-mkdir.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/3fd3d9c743d719a3ae658cdf79cd98e5/picotoolBuild-patch.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/3fd3d9c743d719a3ae658cdf79cd98e5/picotoolBuild-test.rule
+C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/CMakeFiles/3fd3d9c743d719a3ae658cdf79cd98e5/picotoolBuild-update.rule

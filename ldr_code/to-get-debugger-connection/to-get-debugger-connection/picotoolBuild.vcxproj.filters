@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\3fd3d9c743d719a3ae658cdf79cd98e5\picotoolBuild-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\3fd3d9c743d719a3ae658cdf79cd98e5\picotoolBuild-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\3fd3d9c743d719a3ae658cdf79cd98e5\picotoolBuild-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\3fd3d9c743d719a3ae658cdf79cd98e5\picotoolBuild-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\3fd3d9c743d719a3ae658cdf79cd98e5\picotoolBuild-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\3fd3d9c743d719a3ae658cdf79cd98e5\picotoolBuild-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\3fd3d9c743d719a3ae658cdf79cd98e5\picotoolBuild-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\3fd3d9c743d719a3ae658cdf79cd98e5\picotoolBuild-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\d244725b8ab50756ed2be738c3083c09\picotoolBuild-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\a082429817f24d391b4b1663dd3e4ec2\picotoolBuild.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\CMakeFiles\picotoolBuild" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E9D86C2E-7FC7-377B-BCC5-6FB4FD13C602}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

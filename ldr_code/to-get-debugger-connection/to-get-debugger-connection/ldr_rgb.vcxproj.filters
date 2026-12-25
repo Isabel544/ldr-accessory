@@ -1,0 +1,401 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_stdlib\stdlib.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_gpio\gpio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2040\pico_platform\platform.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_platform_common\common.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_platform_panic\panic.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\hardware_claim\claim.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_sync\sync.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_sync_spin_lock\sync_spin_lock.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_irq\irq.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_sync\sem.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_sync\lock_core.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_sync\mutex.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_sync\critical_section.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_time\time.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_time\timeout_helper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_timer\timer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_util\datetime.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_util\pheap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\common\pico_util\queue.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_uart\uart.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_clocks\clocks.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_pll\pll.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_vreg\vreg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_watchdog\watchdog.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_ticks\ticks.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_bootrom\bootrom.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_bootrom\bootrom_lock.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_boot_lock\boot_lock.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_flash\flash.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_xosc\xosc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_runtime\runtime.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_runtime_init\runtime_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_runtime_init\runtime_init_clocks.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_runtime_init\runtime_init_stack_guard.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_double\double_init_rom_rp2040.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_double\double_math.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_float\float_init_rom_rp2040.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_float\float_math.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_malloc\malloc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_atomic\atomic.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_cxx_options\new_delete.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_standard_binary_info\standard_binary_info.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_printf\printf.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_clib_interface\newlib_interface.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_stdio\stdio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_stdio_usb\reset_interface.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_stdio_usb\stdio_usb.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_stdio_usb\stdio_usb_descriptors.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_unique_id\unique_id.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_flash\flash.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_xip_cache\xip_cache.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\portable\raspberrypi\rp2040\dcd_rp2040.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\portable\raspberrypi\rp2040\rp2040_usb.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\device\usbd.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\device\usbd_control.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\audio\audio_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\cdc\cdc_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\dfu\dfu_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\dfu\dfu_rt_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\hid\hid_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\midi\midi_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\msc\msc_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\net\ecm_rndis_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\net\ncm_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\usbtmc\usbtmc_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\vendor\vendor_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\class\video\video_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\tusb.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\tinyusb\src\common\tusb_fifo.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_fix\rp2040_usb_device_enumeration\rp2040_usb_device_enumeration.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\att_db.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\att_db_util.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\att_dispatch.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\att_server.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\battery_service_server.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\battery_service_client.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\cycling_power_service_server.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\cycling_speed_and_cadence_service_server.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\device_information_service_server.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\device_information_service_client.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\heart_rate_service_server.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\hids_client.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\hids_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\nordic_spp_service_server.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\ublox_spp_service_server.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt-service\ancs_client.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\gatt_client.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\le_device_db_memory.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\le_device_db_tlv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ble\sm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\hci_event_builder.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\3rd-party\micro-ecc\uECC.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\3rd-party\rijndael\rijndael.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\3rd-party\segger-rtt\SEGGER_RTT_printf.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\platform\embedded\btstack_tlv_flash_bank.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\platform\embedded\hci_dump_embedded_stdout.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\platform\embedded\hci_dump_segger_rtt_stdout.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\ad_parser.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_audio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_base64_decoder.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_crypto.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_hid.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_hid_parser.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_linked_list.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_memory.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_memory_pool.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_resample.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_ring_buffer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_run_loop.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_run_loop_base.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_slip.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_tlv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_tlv_none.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\btstack_util.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\hci.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\hci_cmd.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\hci_dump.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\hci_event.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\l2cap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\src\l2cap_signaling.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\3rd-party\md5\md5.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\3rd-party\yxml\yxml.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_btstack\btstack_stdin_pico.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\User\.pico-sdk\sdk\2.2.0\lib\btstack\3rd-party\segger-rtt\SEGGER_RTT.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_irq\irq_handler_chain.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\hardware_divider\divider.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_bit_ops\bit_ops_aeabi.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_divider\divider_hardware.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_double\double_aeabi_rp2040.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_double\double_v1_rom_shim_rp2040.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_int64_ops\pico_int64_ops_aeabi.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_float\float_aeabi_rp2040.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_float\float_v1_rom_shim_rp2040.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_mem_ops\mem_ops_aeabi.S" />
+    <None Include="C:\Users\User\.pico-sdk\sdk\2.2.0\src\rp2_common\pico_crt0\crt0.S" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{5136C5A9-0DED-308E-9351-7404FCA9CDF4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

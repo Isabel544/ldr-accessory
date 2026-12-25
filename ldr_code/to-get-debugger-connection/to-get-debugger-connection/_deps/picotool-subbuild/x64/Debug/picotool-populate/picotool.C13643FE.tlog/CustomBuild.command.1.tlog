@@ -1,0 +1,150 @@
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\0E1A3BF78BB06E4ED47EA9FBD6EDD70E\PICOTOOL-POPULATE-MKDIR.RULE
+setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -Dcfgdir=/Debug -P C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/tmp/picotool-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\0E1A3BF78BB06E4ED47EA9FBD6EDD70E\PICOTOOL-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/tmp/picotool-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\0E1A3BF78BB06E4ED47EA9FBD6EDD70E\PICOTOOL-POPULATE-UPDATE.RULE
+setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/tmp/picotool-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\0E1A3BF78BB06E4ED47EA9FBD6EDD70E\PICOTOOL-POPULATE-PATCH.RULE
+setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\0E1A3BF78BB06E4ED47EA9FBD6EDD70E\PICOTOOL-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\0E1A3BF78BB06E4ED47EA9FBD6EDD70E\PICOTOOL-POPULATE-BUILD.RULE
+setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\0E1A3BF78BB06E4ED47EA9FBD6EDD70E\PICOTOOL-POPULATE-INSTALL.RULE
+setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\0E1A3BF78BB06E4ED47EA9FBD6EDD70E\PICOTOOL-POPULATE-TEST.RULE
+setlocal
+cd C:\1.2_long_distance_connector_PCB\ldr_code\to-get-debugger-connection\to-get-debugger-connection\_deps\picotool-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\16CECDF930643D9906AB26C33E86F0E8\PICOTOOL-POPULATE-COMPLETE.RULE
+setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E make_directory C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/CMakeFiles/Debug/picotool-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -E touch C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/Debug/picotool-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKEFILES\143724C2DE70DFFE72932D627A46C969\PICOTOOL-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\1.2_LONG_DISTANCE_CONNECTOR_PCB\LDR_CODE\TO-GET-DEBUGGER-CONNECTION\TO-GET-DEBUGGER-CONNECTION\_DEPS\PICOTOOL-SUBBUILD\CMAKELISTS.TXT
+setlocal
+C:\Users\User\.pico-sdk\cmake\v3.31.5\bin\cmake.exe -SC:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild -BC:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild --check-stamp-file C:/1.2_long_distance_connector_PCB/ldr_code/to-get-debugger-connection/to-get-debugger-connection/_deps/picotool-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
